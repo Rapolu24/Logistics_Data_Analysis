@@ -1,0 +1,14 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+
+# Environments
+venv/
+env/
+
+# OS / System files
+.DS_Store
+Thumbs.db
+
+# Word documents (Optional: keep if you want to share your reports, remove if private)
+# *.docx
